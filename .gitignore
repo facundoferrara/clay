@@ -1,0 +1,79 @@
+########################################
+# Sistema operativo / editor
+########################################
+
+# Archivos de Windows que no aportan nada
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code settings locales (opcional)
+.vscode/
+
+########################################
+# Godot Engine
+########################################
+
+# Assets importados automáticamente
+.import/
+
+# Archivos de importación generados por Godot
+*.import
+
+# Exportaciones del juego (binarios)
+.export/
+export_presets.cfg
+
+# Cache y metadata interna
+.godot/
+
+# Mono / C# (solo si usás C#)
+.mono/
+*.mono
+
+########################################
+# Web / Node.js
+########################################
+
+# Dependencias instaladas localmente
+node_modules/
+
+# Builds generados
+dist/
+build/
+
+# Variables de entorno (secretos)
+.env
+.env.*
+
+########################################
+# Logs y temporales
+########################################
+
+# Logs genéricos
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+
+########################################
+# Compilados / binarios
+########################################
+
+# Ejecutables y objetos
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+
+########################################
+# Otros
+########################################
+
+# Backups automáticos
+*~
+*.bak
